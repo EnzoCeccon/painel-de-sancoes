@@ -1,118 +1,135 @@
-# Painel de Sanções
+# Painel de Sanções Administrativas - Roraima
 
-Um dashboard moderno e interativo para monitoramento e análise de sanções aplicadas a empresas, desenvolvido com React, TypeScript e Material-UI.
+Sistema de controle e monitoramento de sanções administrativas do Governo do Estado de Roraima.
 
-## 🚀 Funcionalidades
+## 🚀 Aplicação Online
 
-- **Dashboard Interativo**: Visualização de estatísticas em tempo real
-- **Filtros Avançados**: Busca por empresa, CNPJ, órgão e filtros por tipo, status e gravidade
-- **Gráficos Dinâmicos**: Gráficos de pizza e barras usando Nivo
-- **Tabela Responsiva**: Lista completa de sanções com informações detalhadas
-- **Design Moderno**: Interface limpa e profissional com Material-UI
-- **Dados Mock**: Dados de exemplo para demonstração
+**URL da Aplicação:** https://painel-sancoes-roraima.web.app
 
-## 📊 Métricas Disponíveis
+## 📋 Funcionalidades
 
-- Total de sanções
-- Valor total das multas
-- Sanções ativas
-- Média por sanção
-- Distribuição por tipo de sanção
-- Distribuição por gravidade
-- Filtros por status
+- **Dashboard Interativo** com estatísticas em tempo real
+- **Tabela de Sanções** com filtros avançados
+- **Exportação CSV** dos dados filtrados
+- **Interface Responsiva** para desktop e mobile
+- **Dados Reais** do Governo de Roraima
 
 ## 🛠️ Tecnologias Utilizadas
 
-- **React 18** - Biblioteca JavaScript para interfaces
-- **TypeScript** - Tipagem estática para JavaScript
-- **Material-UI (MUI)** - Componentes React para design
-- **Nivo** - Biblioteca de gráficos para React
-- **Vite** - Build tool e dev server
-- **Emotion** - CSS-in-JS para estilização
+- **React 18** com TypeScript
+- **Material-UI (MUI)** para interface
+- **Vite** para build e desenvolvimento
+- **Firebase Hosting** para hospedagem
+- **Firestore** para banco de dados (opcional)
 
-## 📦 Instalação
+## 📊 Estatísticas Exibidas
 
-1. Clone o repositório:
+- **Total de Sanções**
+- **Sanções Ativas**
+- **Sanções Suspensas**
+- **Sanções Cumpridas**
+- **Sanções Inativas**
+- **Valor Total** das sanções
+
+## 🔧 Configuração Local
+
+### Pré-requisitos
+- Node.js 16+
+- npm ou yarn
+
+### Instalação
 ```bash
-git clone <url-do-repositorio>
-cd painel-sancoes
-```
+# Clonar o repositório
+git clone https://github.com/EnzoCeccon/painel-de-sancoes.git
+cd painel-de-sancoes
 
-2. Instale as dependências:
-```bash
+# Instalar dependências
 npm install
-```
 
-3. Execute o projeto:
-```bash
+# Executar em desenvolvimento
 npm run dev
 ```
 
-4. Acesse no navegador:
-```
-http://localhost:5173
+### Build para Produção
+```bash
+npm run build
 ```
 
-## 🏗️ Estrutura do Projeto
+## 🔥 Configuração do Firebase
+
+Para usar o Firestore como banco de dados:
+
+1. **Obter Credenciais:**
+   - Acesse [Firebase Console](https://console.firebase.google.com/)
+   - Selecione o projeto `painel-sancoes-roraima`
+   - Vá em Project Settings > General
+   - Role para baixo até "Your apps"
+   - Clique no ícone da web (</>)
+   - Copie a configuração
+
+2. **Atualizar Configuração:**
+   - Edite `src/config/firebase.ts`
+   - Substitua as credenciais pelas reais do seu projeto
+
+3. **Configurar Firestore:**
+   - No Firebase Console, vá em Firestore Database
+   - Crie o banco de dados
+   - Configure as regras para acesso público (leitura)
+
+## 📁 Estrutura do Projeto
 
 ```
 src/
 ├── components/
-│   └── Dashboard.tsx          # Componente principal
+│   ├── Dashboard.tsx      # Componente principal
+│   └── Auth.tsx          # Componente de autenticação (não usado)
+├── config/
+│   └── firebase.ts       # Configuração do Firebase
 ├── data/
-│   └── mockSancoes.ts         # Dados de exemplo
+│   └── mockSancoes.ts    # Dados mock
+├── services/
+│   ├── csvService.ts     # Serviço para CSV
+│   └── firebaseService.ts # Serviço do Firestore
 ├── types/
-│   └── sancoes.ts            # Tipos TypeScript
-├── App.tsx                   # Componente raiz
-├── main.tsx                  # Ponto de entrada
-├── theme.ts                  # Configuração do tema
-└── index.css                 # Estilos globais
+│   └── sancoes.ts        # Tipos TypeScript
+└── App.tsx               # Componente raiz
 ```
 
-## 📋 Tipos de Sanções
+## 🚀 Deploy
 
-- **Multa**: Penalidade financeira
-- **Embargo**: Suspensão de atividades
-- **Interdição**: Proibição temporária
-- **Suspensão**: Pausa nas operações
-- **Advertência**: Aviso formal
+A aplicação está configurada para deploy automático via GitHub Actions:
 
-## 🎨 Personalização
+1. **Push para GitHub** - Deploy automático na branch `master`
+2. **Deploy Manual** - `firebase deploy`
 
-O projeto usa um tema personalizado do Material-UI que pode ser facilmente modificado no arquivo `src/theme.ts`. As cores principais são:
+## 📝 Dados
 
-- **Primária**: Azul (#1976d2)
-- **Secundária**: Rosa (#dc004e)
-- **Sucesso**: Verde (#2e7d32)
-- **Aviso**: Laranja (#ed6c02)
-- **Erro**: Vermelho (#d32f2f)
+Os dados são carregados do arquivo `public/sancoes.csv` que contém:
+- Nome/Empresa
+- Órgão
+- Processo
+- Contrato
+- Tipo de Sanção
+- Valor
+- Abrangência
+- Situação
+- Datas de Aplicação e Vencimento
+- Descrição
 
-## 🔧 Scripts Disponíveis
+## 🤝 Contribuição
 
-- `npm run dev` - Inicia o servidor de desenvolvimento
-- `npm run build` - Gera build de produção
-- `npm run preview` - Visualiza o build de produção
-
-## 📱 Responsividade
-
-O painel é totalmente responsivo e funciona bem em:
-- Desktop (1200px+)
-- Tablet (768px - 1199px)
-- Mobile (320px - 767px)
-
-## 🚀 Próximos Passos
-
-- [ ] Integração com API real
-- [ ] Exportação de relatórios (PDF/Excel)
-- [ ] Notificações em tempo real
-- [ ] Mapa de localização das sanções
-- [ ] Dashboard administrativo
-- [ ] Sistema de usuários e permissões
+1. Faça um fork do projeto
+2. Crie uma branch para sua feature (`git checkout -b feature/AmazingFeature`)
+3. Commit suas mudanças (`git commit -m 'Add some AmazingFeature'`)
+4. Push para a branch (`git push origin feature/AmazingFeature`)
+5. Abra um Pull Request
 
 ## 📄 Licença
 
-Este projeto está sob a licença MIT.
+Este projeto é desenvolvido para o Governo do Estado de Roraima.
 
-## 👨‍💻 Desenvolvido por
+## 📞 Contato
 
-Criado com ❤️ usando React e TypeScript 
+- **Desenvolvedor:** Enzo Ceccon
+- **Email:** contatoegceccon@gmail.com
+- **Projeto:** https://github.com/EnzoCeccon/painel-de-sancoes 
