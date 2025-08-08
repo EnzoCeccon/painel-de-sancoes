@@ -25,7 +25,6 @@ import {
   Snackbar,
 } from '@mui/material';
 import {
-  Add as AddIcon,
   Search as SearchIcon,
   BarChart as BarChartIcon,
   Warning as WarningIcon,
@@ -228,16 +227,6 @@ const Dashboard: React.FC = () => {
               </Typography>
             </Box>
           </Box>
-          <Button
-            variant="contained"
-            startIcon={<AddIcon />}
-            sx={{ 
-              bgcolor: 'primary.main',
-              '&:hover': { bgcolor: 'primary.dark' }
-            }}
-          >
-            + Nova Sanção
-          </Button>
         </Box>
 
         {/* Cards de Estatísticas */}
