@@ -1,0 +1,71 @@
+{
+  "hash": "943f06f5",
+  "browserHash": "d3acbd8c",
+  "optimized": {
+    "react": {
+      "src": "../../node_modules/react/index.js",
+      "file": "react.js",
+      "fileHash": "258ff3a5",
+      "needsInterop": true
+    },
+    "react-dom/client": {
+      "src": "../../node_modules/react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "968cb70b",
+      "needsInterop": true
+    },
+    "@mui/material/styles": {
+      "src": "../../node_modules/@mui/material/styles/index.js",
+      "file": "@mui_material_styles.js",
+      "fileHash": "96dcbcf5",
+      "needsInterop": false
+    },
+    "@mui/material/CssBaseline": {
+      "src": "../../node_modules/@mui/material/CssBaseline/index.js",
+      "file": "@mui_material_CssBaseline.js",
+      "fileHash": "d97673cc",
+      "needsInterop": false
+    },
+    "@mui/material": {
+      "src": "../../node_modules/@mui/material/index.js",
+      "file": "@mui_material.js",
+      "fileHash": "4c891dfd",
+      "needsInterop": false
+    },
+    "@mui/icons-material": {
+      "src": "../../node_modules/@mui/icons-material/esm/index.js",
+      "file": "@mui_icons-material.js",
+      "fileHash": "a6467774",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-T5BNSFD4": {
+      "file": "chunk-T5BNSFD4.js"
+    },
+    "chunk-4436UPEO": {
+      "file": "chunk-4436UPEO.js"
+    },
+    "chunk-5FSQVDCT": {
+      "file": "chunk-5FSQVDCT.js"
+    },
+    "chunk-A73HBMFT": {
+      "file": "chunk-A73HBMFT.js"
+    },
+    "chunk-XWJANL2F": {
+      "file": "chunk-XWJANL2F.js"
+    },
+    "chunk-MV2NARKO": {
+      "file": "chunk-MV2NARKO.js"
+    },
+    "chunk-QIKCG6KK": {
+      "file": "chunk-QIKCG6KK.js"
+    },
+    "chunk-W62RM5P4": {
+      "file": "chunk-W62RM5P4.js"
+    },
+    "chunk-KRQVU3GS": {
+      "file": "chunk-KRQVU3GS.js"
+    }
+  }
+}

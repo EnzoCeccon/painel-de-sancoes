@@ -1,0 +1,11 @@
+id,nome,orgao,processo,contrato,tipo,valor,abrangencia,situacao,dataAplicacao,dataVencimento,descricao
+1,Construtora ABC Ltda,TCU,123456.789.2024-12,001/2024,Multa,250000.00,Federal,Ativa,2024-01-15,2024-04-15,Descumprimento de normas em contratação pública
+2,Empresa XYZ S.A.,CGU,987654.321.2024-45,002/2024,Inabilitação,,Nacional,Ativa,2024-02-20,2027-02-20,Inabilitação por irregularidades em licitação
+3,Fornecedora DEF ME,ANATEL,456789.123.2024-67,003/2024,Multa,75000.00,Federal,Suspensa,2024-01-10,2024-04-10,Multa por descumprimento de metas de qualidade
+4,Transportes GHI Ltda,ANTT,789123.456.2024-89,004/2024,Suspensão,,Federal,Ativa,2024-03-05,2024-06-05,Suspensão de autorização de transporte
+5,Construções JKL S.A.,CREA,321654.987.2024-23,005/2024,Advertência,,Estadual,Cumprida,2024-02-28,2024-05-28,Advertência por descumprimento de normas técnicas
+6,Alimentos MNO Ltda,ANVISA,654321.789.2024-34,006/2024,Embargo,,Federal,Ativa,2024-03-10,2024-06-10,Embargo por condições insalubres
+7,Energia PQR S.A.,ANEEL,147258.369.2024-56,007/2024,Multa,500000.00,Federal,Cumprida,2023-12-15,2024-03-15,Multa por interrupção não autorizada do serviço
+8,Telecomunicações STU Ltda,ANATEL,963852.741.2024-78,008/2024,Multa,150000.00,Federal,Suspensa,2023-11-20,2024-02-20,Multa por descumprimento de metas de qualidade
+9,Mineração VWX S.A.,DNPM,852963.147.2024-90,009/2024,Embargo,,Federal,Ativa,2024-03-01,2024-06-01,Embargo por atividades minerárias irregulares
+10,Bancos YZA Ltda,BACEN,741852.963.2024-12,010/2024,Multa,300000.00,Federal,Ativa,2024-02-15,2024-05-15,Multa por descumprimento de normas bancárias 
