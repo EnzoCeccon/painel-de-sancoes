@@ -31,7 +31,6 @@ import {
   CheckCircle as CheckCircleIcon,
   Schedule as ScheduleIcon,
   AttachMoney as MoneyIcon,
-  Business as BusinessIcon,
   Gavel as GavelIcon,
   Block as BlockIcon,
   Pause as PauseIcon,
@@ -212,18 +211,87 @@ const Dashboard: React.FC = () => {
   return (
     <Box sx={{ minHeight: '100vh', bgcolor: 'background.default', py: 3 }}>
       <Container maxWidth="xl">
-        {/* Header */}
-        <Box sx={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', mb: 4 }}>
-          <Box sx={{ display: 'flex', alignItems: 'center', gap: 2 }}>
-            <Avatar sx={{ bgcolor: '#1976d2', width: 48, height: 48 }}>
-              <BusinessIcon />
-            </Avatar>
-            <Box>
-              <Typography variant="h3" component="h1" sx={{ color: '#1976d2', fontWeight: 'bold' }}>
+        {/* Banner Oficial - Controladoria Geral do Estado de Roraima */}
+        <Box sx={{ 
+          background: 'linear-gradient(90deg, #FFD700 0%, #FFFFFF 50%, #228B22 100%)',
+          border: '1px solid #ddd',
+          borderRadius: '8px',
+          mb: 4,
+          overflow: 'hidden'
+        }}>
+          {/* Faixas do Banner */}
+          <Box sx={{ 
+            height: '8px',
+            background: 'linear-gradient(90deg, #FFD700 0%, #FFFFFF 50%, #228B22 100%)'
+          }} />
+          
+          {/* Conteúdo do Banner */}
+          <Box sx={{ 
+            p: 3,
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'space-between',
+            flexWrap: 'wrap',
+            gap: 2
+          }}>
+            {/* Logo e Texto da Controladoria */}
+            <Box sx={{ display: 'flex', alignItems: 'center', gap: 2 }}>
+              <Box sx={{ 
+                width: 60,
+                height: 60,
+                background: 'linear-gradient(135deg, #228B22, #32CD32)',
+                borderRadius: '50%',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+                border: '3px solid #FFD700'
+              }}>
+                <Typography sx={{ color: 'white', fontWeight: 'bold', fontSize: '12px', textAlign: 'center' }}>
+                  CGE
+                </Typography>
+              </Box>
+              <Box>
+                <Typography variant="h4" sx={{ 
+                  color: '#000',
+                  fontWeight: 'bold',
+                  fontSize: { xs: '1.5rem', md: '2rem' },
+                  mb: 0.5
+                }}>
+                  TRANSPARÊNCIA
+                </Typography>
+                <Typography variant="body1" sx={{ 
+                  color: '#000',
+                  fontSize: { xs: '0.8rem', md: '1rem' },
+                  fontWeight: '500'
+                }}>
+                  CONTROLADORIA GERAL DO ESTADO DE RORAIMA
+                </Typography>
+              </Box>
+            </Box>
+
+            {/* Informações do Painel */}
+            <Box sx={{ textAlign: 'right' }}>
+              <Typography variant="h4" sx={{ 
+                color: '#1976d2',
+                fontWeight: 'bold',
+                fontSize: { xs: '1.2rem', md: '1.5rem' },
+                mb: 0.5
+              }}>
                 Painel de Sanções - Roraima
               </Typography>
-              <Typography variant="h6" color="text.secondary">
+              <Typography variant="body2" sx={{ 
+                color: '#666',
+                fontSize: { xs: '0.7rem', md: '0.9rem' },
+                mb: 0.5
+              }}>
                 Sistema de Controle e Monitoramento de Sanções Administrativas
+              </Typography>
+              <Typography variant="caption" sx={{ 
+                color: '#000',
+                fontSize: { xs: '0.6rem', md: '0.8rem' },
+                fontWeight: '500'
+              }}>
+                Última Atualização: 09/2025
               </Typography>
             </Box>
           </Box>
