@@ -4,7 +4,7 @@
 
 1. Acesse [Firebase Console](https://console.firebase.google.com/)
 2. Clique em "Adicionar projeto"
-3. Digite o nome do projeto (ex: "painel-sancoes-roraima")
+3. Digite o nome do projeto (ex: "s-roraimay")
 4. Siga os passos para criar o projeto
 
 ## 2. Configurar Firestore Database

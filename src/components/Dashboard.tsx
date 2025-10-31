@@ -218,60 +218,15 @@ const Dashboard: React.FC = () => {
           overflow: 'hidden',
           boxShadow: '0 4px 8px rgba(0,0,0,0.1)'
         }}>
-          {/* Imagem do Banner */}
-          <Box sx={{
-            width: '100%',
-            height: { xs: '200px', md: '300px' },
-            backgroundImage: 'url(/banner-controladoria.jpg)',
-            backgroundSize: 'cover',
-            backgroundPosition: 'center',
-            backgroundRepeat: 'no-repeat',
-            display: 'flex',
-            alignItems: 'center',
-            justifyContent: 'center',
-            position: 'relative',
-            '&::before': {
-              content: '""',
-              position: 'absolute',
-              top: 0,
-              left: 0,
-              right: 0,
-              bottom: 0,
-              background: 'rgba(0,0,0,0.3)',
-              zIndex: 1
-            }
-          }}>
-            {/* Conteúdo sobreposto */}
-            <Box sx={{ 
-              position: 'relative',
-              zIndex: 2,
-              textAlign: 'center',
-              color: 'white',
-              p: 3
-            }}>
-              <Typography variant="h3" sx={{ 
-                fontWeight: 'bold',
-                fontSize: { xs: '1.5rem', md: '2.5rem' },
-                mb: 1,
-                textShadow: '2px 2px 4px rgba(0,0,0,0.5)'
-              }}>
-                Painel de Sanções - Roraima
-              </Typography>
-              <Typography variant="h6" sx={{ 
-                fontSize: { xs: '1rem', md: '1.2rem' },
-                mb: 2,
-                textShadow: '1px 1px 2px rgba(0,0,0,0.5)'
-              }}>
-                Sistema de Controle e Monitoramento de Sanções Administrativas
-              </Typography>
-              <Typography variant="body2" sx={{ 
-                fontSize: { xs: '0.8rem', md: '1rem' },
-                textShadow: '1px 1px 2px rgba(0,0,0,0.5)'
-              }}>
-                Controladoria Geral do Estado de Roraima
-              </Typography>
-            </Box>
-          </Box>
+          <img 
+            src="/banner-controladoria.png" 
+            alt="Banner Controladoria Geral do Estado de Roraima"
+            style={{
+              width: '100%',
+              height: 'auto',
+              display: 'block'
+            }}
+          />
         </Box>
 
         {/* Cards de Estatísticas */}
@@ -555,8 +510,11 @@ const Dashboard: React.FC = () => {
                         />
                       </TableCell>
                       <TableCell>
-                        <Box sx={{ display: 'flex', alignItems: 'center', gap: 1 }}>
+                        <Box sx={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 0.5 }}>
                           {getIconeSituação(sanção.situação)}
+                          <Typography variant="caption" color="text.secondary">
+                            {sanção.situação}
+                          </Typography>
                         </Box>
                       </TableCell>
                     </TableRow>
